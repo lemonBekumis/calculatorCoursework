@@ -8,6 +8,12 @@
 
 #include <stdio.h>
 #include <math.h>
+#include <stdlib.h>
+#include <string.h>
+
+#define MAX 10
+
+
 
 /* Arithmetic Calculator Logic */
 float arithmeticCalculator(float a, float b){
@@ -30,14 +36,15 @@ float arithmeticCalculator(float a, float b){
             //b in divide logic cannot be 0, 
             //or the result will be undefined
             if(b == 0){
-                printf("undefined");
+                printf("Undefined: cannot divide by 0\n");
             }
             else{
                 return a / b;
             }
             break;
         default:
-            printf("undefined");
+            printf("Invalid\n");
+            return 0;
     }
 }
 
@@ -58,15 +65,20 @@ double scientificCalculator(float c){
         case 4:
             //C cannot be negative or it is going to be imaginary number 
             if(c < 0){
-                return -1;
+                printf("Undefined: cannot square root negative number");
+                return 0;
             }
             else{
                 return sqrt(c);
             }
+        default:
+            printf("Invalid");
+            return 0;
     }
 }
 
+
 int main(){
+    //Temp test
     arithmeticCalculator(3, 5);
-    scientificCalculator(180);
 }
