@@ -13,7 +13,18 @@
 
 #define MAX 10
 
+/* These are global variables because they are needed in the whole function and code*/
+float memoryValue = 0;
+char history[MAX][50];
+int historyCount = 0;
 
+/* Add Operation to History */
+void addToHistory(char entry[]){
+    if(historyCount < MAX){
+        strcpy(history[historyCount], entry);
+        historyCount++;
+    }
+}
 
 /* Arithmetic Calculator Logic */
 float arithmeticCalculator(float a, float b){
@@ -77,6 +88,19 @@ double scientificCalculator(float c){
     }
 }
 
+void showHistory(){
+    printf("\nCalculation History\n");
+    //No history count yet
+    if(historyCount == 0){
+        printf("No history\n");
+    }
+    //iteration loop for history count
+    else{
+        for(int i = 0; i < historyCount; i++){
+            printf("%d. %s\n", i+1, history[i]);
+        }
+    }
+}
 
 int main(){
     //Temp test
