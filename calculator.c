@@ -41,15 +41,15 @@ float divide(float a, float b)
 /* Scientific */
 //degrees to radian multiply the measure by pi/180
 //since c trigonometric functions are in radians, but people usually input degree 
-double sin(double angle)
+double sine(double angle)
 {
     return sin(angle * PI / 180.0); 
 }
-double cos(double angle)
+double cosine(double angle)
 {
     return cos(angle * PI/180.0);
 }
-double tan(double angle)
+double tangent(double angle)
 {
     return tan(angle * PI/180.0);
 }

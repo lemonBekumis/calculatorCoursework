@@ -28,9 +28,9 @@ float multiply(float a, float b);
 float divide(float a, float b);
 
 /* Scientific Operations (R2) */
-double sin(double angle);
-double cos(double angle);
-double tan(double angle);
+double sine(double angle);
+double cosine(double angle);
+double tangent(double angle);
 double squareRoot(double num);
 
 /* Memory Operations (R3) */
