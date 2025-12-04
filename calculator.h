@@ -1,6 +1,7 @@
 /* Safeguard */
 #ifndef CALCULATOR_H
 #define CALCULATOR_H
+
 #include <math.h>
 #define MAX_HISTORY 10
 #define PI 3.1415926535
