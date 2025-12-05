@@ -152,5 +152,5 @@ void loadHistory(calculator *calc, const char *filename)
         }
     }
     fclose(file);
-    printf("Previous session history loaded.\n");
+    printf("Previous history loaded.\n");
 }

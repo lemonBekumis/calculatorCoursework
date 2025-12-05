@@ -14,7 +14,7 @@
 
 void printMenu()
 {
-    printf("\n======ADVANCED CALCULATOR======\n");
+    printf("\n======CALCULATOR======\n");
     printf("Arithmetic: 1.Addition 2.Subtraction 3.Multiplication 4.Division\n");
     printf("Scientific: 5.Sin 6.Cos 7.Tan 8.Sqrt\n");
     printf("Memory: 9.Memory Store 10.Memory Recall 11.Memory Clear\n");
