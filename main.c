@@ -35,7 +35,8 @@ int main()
     int choice;
     double num1, num2, result;
     char operation[50];
-    while(1){
+    while(1)
+    {
         printMenu();
         if(scanf("%d", &choice) != 1)
         {

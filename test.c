@@ -26,7 +26,7 @@
 /* Arithmetic */
 /*Addition*/
 void test_add_normal(){
-    CU_ASSERT_PASS(add(5, 3) == 8);
+    CU_ASSERT_PASS(add(3, 3) == 8);
 }
 void test_add_boundary(){
     CU_ASSERT_PASS(add(0, 0) == 0);
@@ -99,9 +99,9 @@ int main(){
     CU_add_test(suite, "Add Uncertain", test_add_uncertain);
 
     CU_add_test(suite, "Subtraction Normal", test_sub_normal);
-    CU_add_test(suite, "Subtraction Normal", test_sub_boundary);
-    CU_add_test(suite, "Subtraction Normal", test_sub_invalid);
-    CU_add_test(suite, "Subtraction Normal", test_sub_uncertain);
+    CU_add_test(suite, "Subtraction Boundary", test_sub_boundary);
+    CU_add_test(suite, "Subtraction Invalid", test_sub_invalid);
+    CU_add_test(suite, "Subtraction Uncertain", test_sub_uncertain);
     
     CU_add_test(suite, "Multiplication Normal", test_mul_normal);
     CU_add_test(suite, "Multiplication Boundary", test_mul_boundary);
