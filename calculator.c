@@ -18,19 +18,19 @@ void initCalculator(calculator *calc)
 }
 
 /* Arithmeatic */
-float add(float a, float b)
+double add(double a, double b)
 {
     return a + b;
 }
-float subtract(float a, float b)
+double subtract(double a, double b)
 {
     return a - b;
 }
-float multiply(float a, float b)
+double multiply(double a, double b)
 {
     return a * b;
 }
-float divide(float a, float b)
+double divide(double a, double b)
 {
     if(b == 0)
         return NAN;
@@ -94,7 +94,7 @@ void addToHistory(calculator *calc, const char *operation, double result)
     }
     else
     {
-        strcpy(calc->entries[MAX_HISTORY - 1].operation, operation);
+        strcpy(calc->entries[calc->count].operation, operation);
         calc->entries[calc->count].result = result;
         calc->count++;
     }

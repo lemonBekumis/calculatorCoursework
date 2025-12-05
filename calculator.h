@@ -23,10 +23,10 @@ typedef struct{
 void initCalculator(calculator *calc);
 
 /* Arithmetic Operations (R1) */
-float add(float a, float b);
-float subtract(float a, float b);
-float multiply(float a, float b);
-float divide(float a, float b);
+double add(double a, double b);
+double subtract(double a, double b);
+double multiply(double a, double b);
+double divide(double a, double b);
 
 /* Scientific Operations (R2) */
 double sine(double angle);
